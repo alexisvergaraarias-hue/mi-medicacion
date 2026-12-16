@@ -1,6 +1,6 @@
 {
-  "code": 32,
-  "name": "4.1",
+  "code": 33,
+  "name": "4.2",
   "apk": "https://raw.githubusercontent.com/alexisvergaraarias-hue/mi-medicacion/main/apk/Mi-medicacion.apk",
-  "notes": "Botón «Buscar actualización» en Ajustes: a partir de ahora la app se actualiza desde aquí."
+  "notes": "Cartilla de vacunas actualizada al calendario oficial de Castilla y León 2026:\n• Neumococo VNC20 a los 2, 4, 6 y 11 meses\n• Rotavirus con 3 dosis si la vacuna es de 3 dosis\n• Meningococo ACWY a los 4 y 12 meses\n• Gripe infantil hasta los 11 años (espray nasal desde los 2 años)\n• VPH9 en una dosis, y captación de varones hasta los 25 años\n• VNC21 a los 65 años"
 }

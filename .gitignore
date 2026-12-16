@@ -1,0 +1,5 @@
+# La clave de firma NUNCA va al repositorio
+*.jks
+*.keystore
+*.idsig
+build/
